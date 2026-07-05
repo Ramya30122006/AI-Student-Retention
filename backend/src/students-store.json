@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Ava Chen",
+    "risk": "medium",
+    "gpa": 3.2,
+    "attendance": 84,
+    "cohort": "CS101",
+    "email": "ava@example.edu"
+  },
+  {
+    "id": 2,
+    "name": "Liam Ortiz",
+    "risk": "high",
+    "gpa": 2.6,
+    "attendance": 71,
+    "cohort": "ENG202",
+    "email": "liam@example.edu"
+  },
+  {
+    "id": 3,
+    "name": "Mina Patel",
+    "risk": "low",
+    "gpa": 3.8,
+    "attendance": 91,
+    "cohort": "MATH301",
+    "email": "mina@example.edu"
+  },
+  {
+    "id": 4,
+    "name": "Noah Kim",
+    "risk": "high",
+    "gpa": 2.4,
+    "attendance": 67,
+    "cohort": "BIO110",
+    "email": "noah@example.edu"
+  }
+]

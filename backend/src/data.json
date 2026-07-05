@@ -1,0 +1,644 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Ava Chen",
+      "risk": "medium",
+      "gpa": 3.2,
+      "attendance": 84,
+      "cohort": "CS101",
+      "email": "ava@example.edu"
+    },
+    {
+      "id": 2,
+      "name": "Liam Ortiz",
+      "risk": "high",
+      "gpa": 2.6,
+      "attendance": 71,
+      "cohort": "ENG202",
+      "email": "liam@example.edu"
+    },
+    {
+      "id": 3,
+      "name": "Mina Patel",
+      "risk": "low",
+      "gpa": 3.8,
+      "attendance": 91,
+      "cohort": "MATH301",
+      "email": "mina@example.edu"
+    },
+    {
+      "id": 4,
+      "name": "Noah Kim",
+      "risk": "high",
+      "gpa": 2.4,
+      "attendance": 67,
+      "cohort": "BIO110",
+      "email": "noah@example.edu"
+    }
+  ],
+  "analytics": {
+    "attendanceTrend": [
+      {
+        "week": "W1",
+        "attendance": 82,
+        "retention": 88
+      },
+      {
+        "week": "W2",
+        "attendance": 85,
+        "retention": 89
+      },
+      {
+        "week": "W3",
+        "attendance": 80,
+        "retention": 86
+      },
+      {
+        "week": "W4",
+        "attendance": 88,
+        "retention": 91
+      },
+      {
+        "week": "W5",
+        "attendance": 84,
+        "retention": 90
+      }
+    ],
+    "riskDistribution": [
+      {
+        "name": "Low",
+        "value": 58
+      },
+      {
+        "name": "Medium",
+        "value": 27
+      },
+      {
+        "name": "High",
+        "value": 15
+      }
+    ],
+    "retentionMetrics": {
+      "retentionRate": 89,
+      "atRiskCount": 248,
+      "interventions": 94
+    },
+    "activityLogs": [
+      {
+        "id": 1,
+        "title": "Attendance dip",
+        "detail": "40 students logged a 15% week-over-week decline in attendance."
+      },
+      {
+        "id": 2,
+        "title": "Intervention queued",
+        "detail": "Academic mentors were assigned to 12 flagged learners."
+      },
+      {
+        "id": 3,
+        "title": "Support request",
+        "detail": "Three students requested tutoring and counseling follow up."
+      }
+    ]
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.edu",
+      "role": "admin"
+    },
+    {
+      "id": 50,
+      "name": "Teacher Jane",
+      "email": "teacher@example.edu",
+      "role": "teacher"
+    },
+    {
+      "id": 100,
+      "name": "Parent Smith",
+      "email": "parent@example.edu",
+      "role": "parent",
+      "childId": 1
+    },
+    {
+      "id": 1,
+      "name": "Ava Chen",
+      "email": "ava@example.edu",
+      "role": "student"
+    },
+    {
+      "id": 2,
+      "name": "Liam Ortiz",
+      "email": "liam@example.edu",
+      "role": "student"
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "name": "Science",
+      "head": "Dr. Adams"
+    },
+    {
+      "id": 2,
+      "name": "Arts",
+      "head": "Prof. Lee"
+    },
+    {
+      "id": 3,
+      "name": "Commerce",
+      "head": "Dr. Kumar"
+    }
+  ],
+  "courses": [
+    {
+      "id": 101,
+      "name": "Physics I",
+      "department": "Science",
+      "credits": 4,
+      "teacherId": 50
+    },
+    {
+      "id": 102,
+      "name": "History of Art",
+      "department": "Arts",
+      "credits": 3,
+      "teacherId": 50
+    },
+    {
+      "id": 103,
+      "name": "Calculus II",
+      "department": "Science",
+      "credits": 4,
+      "teacherId": 50
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "Mathematics 101",
+      "department": "Science",
+      "schedule": "Mon-Wed-Fri 10:00 AM",
+      "studentCount": 25,
+      "teacherId": 50
+    },
+    {
+      "id": 2,
+      "name": "Physics 201",
+      "department": "Science",
+      "schedule": "Tue-Thu 2:00 PM",
+      "studentCount": 20,
+      "teacherId": 50
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1001,
+      "title": "Algebra Problem Set",
+      "description": "Complete exercises 1-20",
+      "dueDate": "2026-07-15",
+      "classId": 1,
+      "maxPoints": 100,
+      "teacherId": 50
+    },
+    {
+      "id": 1002,
+      "title": "Physics Lab Report",
+      "description": "Write up experiment results",
+      "dueDate": "2026-07-20",
+      "classId": 2,
+      "maxPoints": 100,
+      "teacherId": 50
+    },
+    {
+      "id": 1003,
+      "title": "Essay Draft",
+      "description": "First draft of research essay",
+      "dueDate": "2026-07-18",
+      "classId": 1,
+      "maxPoints": 50,
+      "teacherId": 50
+    }
+  ],
+  "grades": [
+    {
+      "id": 1,
+      "assignmentId": 1001,
+      "studentId": 1,
+      "grade": 88,
+      "feedback": "Good work",
+      "gradedAt": "2026-06-20T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "assignmentId": 1002,
+      "studentId": 1,
+      "grade": 92,
+      "feedback": "Excellent lab work",
+      "gradedAt": "2026-06-22T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "assignmentId": 1001,
+      "studentId": 2,
+      "grade": 72,
+      "feedback": "Needs improvement",
+      "gradedAt": "2026-06-20T10:00:00Z"
+    },
+    {
+      "id": 1782872714625,
+      "assignmentId": 1001,
+      "studentId": 1,
+      "grade": 85,
+      "feedback": "good",
+      "gradedBy": 50,
+      "gradedAt": "2026-07-01T02:25:14.625Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "classId": 1,
+      "studentId": 1,
+      "date": "2026-06-23",
+      "present": true
+    },
+    {
+      "id": 2,
+      "classId": 1,
+      "studentId": 1,
+      "date": "2026-06-24",
+      "present": true
+    },
+    {
+      "id": 3,
+      "classId": 1,
+      "studentId": 1,
+      "date": "2026-06-25",
+      "present": false
+    },
+    {
+      "id": 4,
+      "classId": 1,
+      "studentId": 2,
+      "date": "2026-06-23",
+      "present": true
+    },
+    {
+      "id": 5,
+      "classId": 1,
+      "studentId": 2,
+      "date": "2026-06-24",
+      "present": false
+    },
+    {
+      "id": 1782872226940,
+      "classId": 1,
+      "studentId": 3,
+      "date": "2026-07-01",
+      "present": true,
+      "teacherId": 50,
+      "createdAt": "2026-07-01T02:17:06.940Z"
+    },
+    {
+      "id": 1782872597517,
+      "classId": 1,
+      "studentId": 1,
+      "date": "2026-07-01",
+      "present": false,
+      "teacherId": 50,
+      "createdAt": "2026-07-01T02:23:17.517Z"
+    },
+    {
+      "id": 1782872599864,
+      "classId": 1,
+      "studentId": 1,
+      "date": "2026-07-01",
+      "present": false,
+      "teacherId": 50,
+      "createdAt": "2026-07-01T02:23:19.864Z"
+    },
+    {
+      "id": 1782872602249,
+      "classId": 1,
+      "studentId": 3,
+      "date": "2026-07-01",
+      "present": false,
+      "teacherId": 50,
+      "createdAt": "2026-07-01T02:23:22.249Z"
+    },
+    {
+      "id": 1782872603812,
+      "classId": 1,
+      "studentId": 3,
+      "date": "2026-07-01",
+      "present": false,
+      "teacherId": 50,
+      "createdAt": "2026-07-01T02:23:23.812Z"
+    },
+    {
+      "id": 1782872604449,
+      "classId": 1,
+      "studentId": 3,
+      "date": "2026-07-01",
+      "present": false,
+      "teacherId": 50,
+      "createdAt": "2026-07-01T02:23:24.449Z"
+    }
+  ],
+  "interventions": [
+    {
+      "id": 1,
+      "studentId": 2,
+      "type": "Tutoring",
+      "description": "Weekly math tutoring",
+      "dueDate": "2026-07-01",
+      "priority": "high",
+      "status": "planned",
+      "teacherId": 50
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "subject": "Progress Update",
+      "message": "Ava is doing well in class.",
+      "from": "teacher@example.edu",
+      "type": "parent_communication",
+      "status": "sent",
+      "createdAt": "2026-06-20T10:00:00Z"
+    }
+  ],
+  "meetings": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "teacherId": 50,
+      "date": "2026-07-05",
+      "time": "3:00 PM",
+      "reason": "Quarterly review",
+      "type": "parent_teacher_conference",
+      "status": "scheduled"
+    }
+  ],
+  "payments": [
+    {
+      "studentId": 1,
+      "status": "Paid",
+      "dueDate": "2026-08-01",
+      "balance": 0,
+      "totalFees": 5000,
+      "paidAmount": 5000
+    },
+    {
+      "studentId": 2,
+      "status": "Partial",
+      "dueDate": "2026-08-01",
+      "balance": 1500,
+      "totalFees": 5000,
+      "paidAmount": 3500
+    }
+  ],
+  "resources": [
+    {
+      "id": 1,
+      "classId": 1,
+      "name": "Lecture Notes Week 1",
+      "type": "PDF",
+      "url": "/files/lec1.pdf",
+      "description": "Intro to algebra"
+    },
+    {
+      "id": 2,
+      "classId": 1,
+      "name": "Practice Problems",
+      "type": "Doc",
+      "url": "/files/pp1.doc",
+      "description": "Extra practice"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Math Class",
+      "date": "2026-07-01",
+      "time": "10:00 AM",
+      "type": "class",
+      "teacherId": 50
+    },
+    {
+      "id": 2,
+      "title": "Parent Meeting - Ava Chen",
+      "date": "2026-07-05",
+      "time": "3:00 PM",
+      "type": "meeting",
+      "teacherId": 50
+    }
+  ],
+  "goals": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "name": "Improve Math Grade",
+      "targetDate": "2026-08-01",
+      "category": "academic",
+      "priority": "high",
+      "status": "active",
+      "progress": 60
+    }
+  ],
+  "progress": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "date": "2026-06-01",
+      "event": "Started new academic year",
+      "type": "milestone"
+    },
+    {
+      "id": 2,
+      "studentId": 1,
+      "date": "2026-06-15",
+      "event": "Improved Math grade to B+",
+      "type": "achievement"
+    }
+  ],
+  "forumPosts": [
+    {
+      "id": 1,
+      "title": "Help with Calculus Problem",
+      "content": "Can someone explain integration by parts?",
+      "author": "Student A",
+      "category": "math",
+      "createdAt": "2026-06-20T10:00:00Z"
+    }
+  ],
+  "forumReplies": [],
+  "badges": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "name": "Math Whiz",
+      "earnedDate": "2026-06-15",
+      "icon": "🧮"
+    }
+  ],
+  "submissions": [],
+  "studyPlans": [],
+  "auditLogs": [
+    {
+      "id": 1,
+      "action": "System Started",
+      "user": "system",
+      "details": "Application initialized",
+      "timestamp": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "action": "User Login",
+      "user": "admin@example.edu",
+      "details": "Admin logged in",
+      "timestamp": "2026-06-20T09:00:00Z"
+    },
+    {
+      "id": 1782870794572,
+      "action": "Bulk Import",
+      "user": "admin@example.edu",
+      "details": "Imported 0 students records",
+      "timestamp": "2026-07-01T01:53:14.572Z"
+    },
+    {
+      "id": 1782870809388,
+      "action": "Report Generated",
+      "user": "admin@example.edu",
+      "details": "Generated Student Enrollment Report report",
+      "timestamp": "2026-07-01T01:53:29.388Z"
+    },
+    {
+      "id": 1782870811930,
+      "action": "Report Generated",
+      "user": "admin@example.edu",
+      "details": "Generated Student Enrollment Report report",
+      "timestamp": "2026-07-01T01:53:31.930Z"
+    }
+  ],
+  "aiMonitoring": {
+    "status": "Operational",
+    "version": "1.0.0",
+    "trainingDataSize": 10000,
+    "metrics": {
+      "accuracy": "92%",
+      "precision": "89%",
+      "recall": "87%",
+      "f1Score": "88%",
+      "drift": "Low",
+      "lastUpdated": "2026-06-25T10:00:00Z",
+      "lastRetrained": "2026-06-01T10:00:00Z"
+    },
+    "alerts": []
+  },
+  "systemSettings": {
+    "enableNotifications": true,
+    "dataRetentionDays": 365,
+    "securityLevel": "High",
+    "mfaRequired": true,
+    "sessionTimeout": 30,
+    "passwordMinLength": 8
+  },
+  "securitySettings": {
+    "mfaEnabled": true,
+    "passwordPolicy": "Strong",
+    "loginAttempts": 5,
+    "sessionTimeout": 30,
+    "ipWhitelist": [],
+    "twoFactorMethods": [
+      "SMS",
+      "Email",
+      "Authenticator App"
+    ]
+  },
+  "notificationTemplates": [
+    {
+      "id": 1,
+      "name": "Welcome Email",
+      "subject": "Welcome to Our Institution",
+      "type": "email",
+      "content": "Welcome!"
+    },
+    {
+      "id": 2,
+      "name": "Assignment Due Reminder",
+      "subject": "Assignment Due Soon",
+      "type": "email",
+      "content": "Your assignment is due soon."
+    },
+    {
+      "id": 3,
+      "name": "Risk Alert",
+      "subject": "Student Risk Alert",
+      "type": "email",
+      "content": "A student has been flagged."
+    }
+  ],
+  "notificationChannels": [
+    "Email",
+    "SMS",
+    "In-App",
+    "Push"
+  ],
+  "generatedReports": [
+    {
+      "id": 1,
+      "name": "Monthly Enrollment",
+      "type": "Student Enrollment Report",
+      "date": "2026-06-01",
+      "format": "PDF",
+      "status": "completed"
+    },
+    {
+      "id": 1782870809388,
+      "name": "Student Enrollment Report Report",
+      "type": "Student Enrollment Report",
+      "format": "PDF",
+      "status": "generating",
+      "createdAt": "2026-07-01T01:53:29.388Z"
+    },
+    {
+      "id": 1782870811930,
+      "name": "Student Enrollment Report Report",
+      "type": "Student Enrollment Report",
+      "format": "PDF",
+      "status": "generating",
+      "createdAt": "2026-07-01T01:53:31.930Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 100,
+      "type": "grade_update",
+      "message": "New grade posted for Math",
+      "timestamp": "2026-06-26T10:00:00Z",
+      "read": false
+    },
+    {
+      "id": 2,
+      "userId": 100,
+      "type": "attendance_alert",
+      "message": "Attendance update for Ava",
+      "timestamp": "2026-06-25T14:00:00Z",
+      "read": true
+    }
+  ],
+  "securityAlerts": [],
+  "recentLogins": [
+    {
+      "email": "admin@example.edu",
+      "time": "2026-06-26T09:00:00Z",
+      "ip": "127.0.0.1"
+    }
+  ]
+}
